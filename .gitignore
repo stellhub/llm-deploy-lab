@@ -1,0 +1,26 @@
+# 模型权重与本地缓存
+/models/
+/weights/
+/checkpoints/
+.cache/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# 本地凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.huggingface/
+
+# Python 环境与运行产物
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
